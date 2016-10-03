@@ -39,6 +39,7 @@
 
 ***
 ## Demo & Retrospectives
+1. ![demo2](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo2.gif)
 
 ***
 ## Testing
