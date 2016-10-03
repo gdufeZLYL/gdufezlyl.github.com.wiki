@@ -98,7 +98,13 @@
 
 ***
 ## Scrum Meeting
-1. [Scrum MeetingI](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Scrum-MeetingI)
+--------------------------------------Scrum MeetingI（2016.9.23）--------------------------------------------<br>
+1. 学习servlet、jsp<br>
+2. 初步完成用户登录以及用户信息传输<br>
+3. 完成JDBC连接MySQL<br>
+4. 初步认识socket网路编程<br>
+5. 开始学习开发用户在线聊天<br>
+-------------------------------------------------------------------------------------------------------------<br>
 
 ***
 ## Demo & Retrospectives
