@@ -26,6 +26,68 @@
 
 ***
 ## Product Backlog
+<table>
+     <tr><td colspan="6" align="center">产品BACKLOG</td></tr>
+     <tr>
+         <td>ID</td>
+         <td>Name</td>
+         <td>Impl</td>
+         <td>Est</td>
+         <td>How to Demo</td>
+         <td>Notes</td>
+     </tr>
+     <tr>
+         <td>1</td>
+         <td>远程桌面监控（教师端）</td>
+         <td>30</td>
+         <td>7</td>
+         <td>登录进入系统，系统自动对学<br>
+             生端监控，如果此时登录学生<br>
+             端,教师端自动生成对学生端<br>
+             桌面监控
+         </td>
+         <td>
+             获取学生端ip, 利用socket<br>
+             网络编程实现
+         </td>
+     </tr>
+     <tr>
+         <td>2</td>
+         <td>文件上传（教师端/学生端）</td>
+         <td>15</td>
+         <td>7</td>
+         <td>登录进入系统，点击“文件<br>
+             上传”，选择要上传的文件<br>
+             返回上传文件成功或者失败
+         </td>
+         <td>无
+         </td>
+     </tr>
+     <tr>
+         <td>3</td>
+         <td>文件下载（教师端/学生端）</td>
+         <td>15</td>
+         <td>7</td>
+         <td>登录进入系统，点击“文件<br>
+             下载”，选择要下载的文件<br>
+             返回上传文件成功或者失败
+         </td>
+         <td>无
+         </td>
+     </tr>
+     <tr>
+         <td>4</td>
+         <td>进入聊天室（教师端/学生端）</td>
+         <td>10</td>
+         <td>7</td>
+         <td>登录进入系统，点击“进入<br>
+             聊天室”，聊天室显示“某学<br>
+             生或老师进入聊天室”
+         </td>
+         <td>无
+         </td>
+     </tr>
+</table>
 
 ***
 ## Architecture & Design
