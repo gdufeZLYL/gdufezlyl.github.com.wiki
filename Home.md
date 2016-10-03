@@ -1,4 +1,4 @@
-# Orz to dalao
+# Orz to dalao（未完待续，持续更新中...）
 ## Team
 * gdufeZLYL(曾庆熙)
 <br>email: 18027894043@163.com<br>
@@ -12,8 +12,9 @@
 <br>
 
 ***
-##  Short description of the JavaWeb
+##  Short description
 远程桌面监控系统
+   该系统分为学生端（被监控端）和教师端（监控端），该系统利用类似机房中的局域网完成教师端（监控端）对学生端（被监控端）进行监控，同时该系统也实现教师端（监控端）和学生端（被监控端）的文件共享、消息传输。
 
 ***
 ##  Software Function
