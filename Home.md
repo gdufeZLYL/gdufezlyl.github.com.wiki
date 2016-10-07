@@ -47,8 +47,8 @@
              桌面监控
          </td>
          <td>
-             获取学生端ip, 利用socket
-             网络编程实现
+             获取学生端ip, 利用多线程编程、
+             socket网络编程实现
          </td>
      </tr>
      <tr>
@@ -95,7 +95,6 @@
 ![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/UseCaseDiagram/1.png)
 ***
 ## Sprint Planning
-
 ***
 ## Scrum Meeting
 --------------------------------------Scrum Meeting1（2016.9.23）------------------------------<br>
@@ -110,8 +109,9 @@
    小组一开始基于Web开发远程桌面系统的设计存在技术层面问题，所以本周将重新开始基于桌面程序开发远程
    桌面系统的设计.<br>
 ### 2. 下周要干什么？
-   曾庆熙（ID:gdufeZLYL）:重新设计wiki，负责更新wiki，负责教师端（监控端）的编写实现，基本实现远
+   曾庆熙(ID:gdufeZLYL):重新设计wiki，负责更新wiki，负责教师端（监控端）的编写实现，基本实现远
    程桌面监控.<br>
+   杨晓城(ID:yxc888):完成学生端和教师端登录界面设计，以及实现登录界面跳转<br>
 ### 3. 有什么问题？
    * Java图形界面数据获得以及界面跳转，事件触发
    * 不熟悉socket网络编程,以及怎么实现桌面屏幕的捕捉<br>
