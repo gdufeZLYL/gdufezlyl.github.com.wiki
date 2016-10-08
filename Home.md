@@ -125,7 +125,7 @@
 ![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/UseCaseDiagram/1.png)
 ***
 ## Sprint Planning
-[Sprint Planning1](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning1(2016.9.29))
+[Sprint Planning1](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning1(2016.9.29))<br>
 [Sprint Planning2](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning2(2016.10.8))
 ***
 ## Scrum Meeting
