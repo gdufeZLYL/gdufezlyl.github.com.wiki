@@ -125,11 +125,7 @@
 ![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/UseCaseDiagram/1.png)
 ***
 ## Sprint Planning
-T1 学生端登录界面<br>
-T2 学生端主页面<br>
-T3 学生端连接教师端<br>
-T4 学生端桌面图像传输<br>
-T5 教师端桌面监控<br>
+
 ***
 ## Scrum Meeting
 --------------------------------------Scrum Meeting1（2016.9.23）------------------------------<br>
