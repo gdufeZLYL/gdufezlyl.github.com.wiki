@@ -130,7 +130,7 @@
 ***
 ## Scrum Meeting
 [Scrum Meeting1](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Scrum-Meeting1(2016.9.29))<br>
-[Scrum Meeting2](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Scrum-MeetingI%EF%BC%882016.10.8%EF%BC%89)
+[Scrum Meeting2](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Scrum-Meeting2(2016.10.8))
 
 ***
 ## Demo & Retrospectives
