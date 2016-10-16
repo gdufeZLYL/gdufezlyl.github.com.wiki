@@ -134,10 +134,12 @@
 
 ***
 ## Demo & Retrospectives
-1.demo2:
+1.demo2:学生登录 && 功能&& 桌面监控
  ![demo2](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo2.gif)
-2.demo3:
+2.demo3:学生文件上传
  ![demo3](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo3.gif)
+3.demo4:教师文件发送
+ ![demo4](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo4.gif)
 
 ***
 ## Testing
