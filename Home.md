@@ -122,6 +122,7 @@
 ## Architecture & Design
 1.用例图： 
 ![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/UseCaseDiagram/1.png)
+![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/UseCaseDiagram/4.png)
 ***
 ## Sprint Planning
 [Sprint Planning1](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning1(2016.9.29))<br>
