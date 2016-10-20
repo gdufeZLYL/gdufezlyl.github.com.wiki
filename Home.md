@@ -25,7 +25,7 @@
 
 ***
 ## Product Backlog
-![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Product-Backlog)
+[Product Backlog](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Product-Backlog)
 ## Architecture & Design
 1.用例图： 
 ![UseCaseDiagram](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/UseCaseDiagram/1.png)
