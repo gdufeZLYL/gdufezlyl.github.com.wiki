@@ -20,8 +20,8 @@
 ##  Software Function
 1. 远程桌面监控（finished）
 2. 文件上传(学生端)(finished)
-3. 文件发送(教师端)
-4. 桌面广播
+3. 文件发送(教师端)(finished)
+4. 桌面广播(finished)
 
 ***
 ## Product Backlog
@@ -57,6 +57,8 @@
  ![demo3](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo3.gif)
 3.demo4:教师文件发送
  ![demo4](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo4.gif)
+4.demo5:教师桌面广播
+ ![demo5](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo5.gif)
 
 ***
 ## Testing
