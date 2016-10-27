@@ -33,7 +33,9 @@
 ***
 ## Sprint Planning
 [Sprint Planning1](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning1(2016.9.29))<br>
-[Sprint Planning2](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning2(2016.10.8))
+[Sprint Planning2](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning2(2016.10.8))<br>
+[Sprint Planning3](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Sprint-Planning3(2016.10.23))
+
 ***
 ## Scrum Meeting
 [Scrum Meeting1](https://github.com/gdufeZLYL/gdufezlyl.github.com/wiki/Scrum-Meeting1(2016.9.29))<br>
