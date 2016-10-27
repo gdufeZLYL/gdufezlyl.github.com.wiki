@@ -21,7 +21,7 @@
 1. 远程桌面监控（finished）
 2. 文件上传(学生端)(finished)
 3. 文件发送(教师端)(finished)
-4. 桌面广播(finished)
+4. 消息发送（教师端）(finished)
 
 ***
 ## Product Backlog
@@ -48,7 +48,7 @@
  ![demo3](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo3.gif)
 3.demo4:教师文件发送
  ![demo4](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo4.gif)
-4.demo5:教师桌面广播
+4.demo5:教师消息发送
  ![demo5](https://github.com/gdufeZLYL/gdufezlyl.github.com/blob/master/demo/demo5.gif)
 
 ***
